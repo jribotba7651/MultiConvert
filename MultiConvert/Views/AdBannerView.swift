@@ -5,7 +5,7 @@ struct AdBannerView: View {
     #if DEBUG
     private let adUnitID = "ca-app-pub-3940256099942544/2934735716"
     #else
-    private let adUnitID = "ca-app-pub-3258994800717071/4399651250"
+    private let adUnitID = "ca-app-pub-8796177402893241/7326469321"
     #endif
 
     private let bannerHeight: CGFloat = 50
